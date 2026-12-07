@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clean Up Windows 11 Bloatware (The Official Built-In Way) - Orion's blog</title>
+<meta name="description" content="Clean Up Windows 11 Bloatware (The Official Built-In Way)">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="index.html"><img src="logo.png" alt="Orion Productions and Stuff logo"><b>Orion's blog</b></a>
+  <p class="tag"><a class="back" href="index.html">&larr; All posts</a></p>
+</header>
+<main>
+<article class="post">
+  <p class="meta">tech, Windows11 &middot; 7 December 2026</p>
+  <h2>Clean Up Windows 11 Bloatware (The Official Built-In Way)</h2>
+  <p>If your laptop runs Windows 11 Enterprise or Education, you don’t need sketchy third-party cleanup scripts anymore—Microsoft added a built-in switch to remove pre-installed apps for good:</p>
+  <p>Press Win + R, type gpedit.msc, and hit Enter.</p>
+  <p>Go to Computer Configuration &gt; Administrative Templates &gt; Windows Components &gt; App Package Deployment.</p>
+  <figure class="ph"><img src="pic-41609.jpg" alt="" loading="lazy"></figure>
+  <p>Open Remove Default Microsoft Store packages from the system and set it to Enabled.</p>
+  <p>Check the boxes for the apps you want gone (like Clipchamp, Solitaire, News, or Weather) and click OK.</p>
+  <figure class="ph"><img src="pic-l82ma.jpg" alt="" loading="lazy"></figure>
+  <p>Sign out and sign back in (or restart)—Windows will remove them and keep them from coming back, even after a PC reset. or if you wanna stay logged in a little longer while run GPUPDATE /FORCE</p>
+  <figure class="ph"><img src="pic-bgdrl.jpg" alt="" loading="lazy"></figure>
+  <p>(Note: This built-in policy only works on Enterprise and Education editions—Home and Pro users will still need a standard uninstaller or script.)</p>
+  <p>Official Microsoft Guide (including how to deploy this across multiple PCs via Intune):https://support.microsoft.com/en-us/servicing/os/windows/docs/2025/08/policy-based-removal-of-pre-installed-microsoft-store-apps</p>
+</article>
+</main>
+<footer>&copy; 2026 Orion's blog &middot; Plain HTML and CSS, hosted on GitHub Pages.</footer>
+</div>
+<script src="counter.js"></script>
+<script src="retro.js"></script>
+</body>
+</html>
